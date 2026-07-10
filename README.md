@@ -59,6 +59,23 @@ In any project, say:
 The skill restates the idea in one sentence, asks which phases to run (default: all three),
 then walks them in order.
 
+## Example (illustrative)
+
+> **You:** `feature-plan: add a "share to Slack" button on the report page`
+>
+> **Claude:** *Idea: let users push a generated report to a Slack channel from the report
+> page. Which phases should I run? (default: all three)*
+
+- **Phase 1 — office-hours** shapes it: who it's for, the one-line problem, the thin-slice
+  direction. Writes a design doc.
+- **Phase 2 — grill-with-docs** interviews you one question at a time, catches that your
+  codebase already calls these *"exports"* not *"shares"*, pins the canonical term, and
+  updates your context doc inline. (Offers an ADR only if the choice is hard to reverse.)
+- **Phase 3 — autoplan** runs CEO → Design → Eng → DX review on the now-consistent plan and
+  returns a verdict.
+
+You end with: a design doc, sharpened terminology committed to your docs, and a reviewed plan.
+
 ## How it works / design notes
 
 - **Strict order, each phase feeds the next.** office-hours output (problem + direction)
