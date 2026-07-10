@@ -1,0 +1,14 @@
+{
+  "name": "feature-plan",
+  "owner": {
+    "name": "parnyukvlad"
+  },
+  "description": "Feature-planning pipeline for Claude Code",
+  "plugins": [
+    {
+      "name": "feature-plan",
+      "source": "./plugins/feature-plan",
+      "description": "office-hours → grill-with-docs → autoplan, in one command"
+    }
+  ]
+}

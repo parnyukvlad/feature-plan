@@ -1,0 +1,10 @@
+{
+  "name": "feature-plan",
+  "description": "One-command feature-planning pipeline: office-hours → grill-with-docs → autoplan",
+  "version": "1.0.0",
+  "author": {
+    "name": "parnyukvlad"
+  },
+  "homepage": "https://github.com/parnyukvlad/feature-plan",
+  "keywords": ["planning", "feature", "workflow", "gstack", "office-hours", "autoplan"]
+}
